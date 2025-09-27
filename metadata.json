@@ -1,0 +1,5 @@
+{
+  "name": "EFL Lesson Architect",
+  "description": "An AI-powered tool for EFL teachers to generate creative and engaging lesson plans, worksheets, and rubrics for Korean middle school students. Simply input your lesson parameters and let the AI design a complete, structured lesson package.",
+  "requestFramePermissions": []
+}
